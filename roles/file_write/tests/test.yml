@@ -1,0 +1,5 @@
+---
+- hosts: localhost
+  remote_user: root
+  roles:
+    - /home/lamer/my_own_namespace/yandex_cloud_elk/roles/file_write
